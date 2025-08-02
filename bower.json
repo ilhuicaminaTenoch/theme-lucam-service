@@ -1,0 +1,22 @@
+{
+  "name": "foundation-compass-app",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "foundation": "zurb/bower-foundation"
+  },
+  "authors": [
+    "Abdellatif <abdellatif@webdevia.com>"
+  ],
+  "description": "",
+  "main": "",
+  "license": "MIT",
+  "homepage": "",
+  "ignore": [
+    "**/.*",
+    "node_modules",
+    "bower_components",
+    "test",
+    "tests"
+  ]
+}
